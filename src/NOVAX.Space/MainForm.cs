@@ -120,12 +120,12 @@ namespace NOVAX.Space
             {
                 foreach (var d in new DirectoryInfo(current).GetDirectories().OrderBy(x => x.Name))
                 {
-                    if (!d.Name.Contains(q, StringComparison.OrdinalIgnoreCase)) continue;
+                    if (!d.Name.IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0) continue;
                     var i = new ListViewItem("▸  " + d.Name); i.SubItems.Add("Folder"); i.SubItems.Add("—"); i.SubItems.Add(d.LastWriteTime.ToString("yyyy-MM-dd HH:mm")); i.Tag = d.FullName; files.Items.Add(i);
                 }
                 foreach (var f in new DirectoryInfo(current).GetFiles().OrderBy(x => x.Name))
                 {
-                    if (!f.Name.Contains(q, StringComparison.OrdinalIgnoreCase)) continue;
+                    if (!f.Name.IndexOf(q, StringComparison.OrdinalIgnoreCase) >= 0) continue;
                     var i = new ListViewItem(f.Name); i.SubItems.Add(f.Extension); i.SubItems.Add(Bytes(f.Length)); i.SubItems.Add(f.LastWriteTime.ToString("yyyy-MM-dd HH:mm")); i.Tag = f.FullName; files.Items.Add(i);
                 }
                 status.Text = files.Items.Count + " items  •  " + current;
