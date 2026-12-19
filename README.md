@@ -8,7 +8,7 @@ A Windows desktop workspace for file management, storage monitoring, duplicate d
 
 ## Source package
 
-The initial source package will be added to this repository as a ZIP archive. Extract it, open `NOVAX-SPACE.sln` in Visual Studio, and build the `Release` configuration.
+The complete source files are stored directly in this repository. Clone or download the repository, open `NOVAX-SPACE.sln` in Visual Studio, and build the `Release` configuration.
 
 ## Features in Preview 0.1.0
 
