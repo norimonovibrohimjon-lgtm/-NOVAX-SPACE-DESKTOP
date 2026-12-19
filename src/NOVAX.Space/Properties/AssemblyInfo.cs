@@ -1,0 +1,12 @@
+using System.Reflection;
+using System.Runtime.InteropServices;
+
+[assembly: AssemblyTitle("NOVAX SPACE")]
+[assembly: AssemblyDescription("Windows desktop workspace")]
+[assembly: AssemblyCompany("NOVAX")]
+[assembly: AssemblyProduct("NOVAX SPACE")]
+[assembly: AssemblyCopyright("Copyright © NOVAX")]
+[assembly: ComVisible(false)]
+[assembly: Guid("a9b97c7a-23b1-4f4b-9b73-7a68d20f1842")]
+[assembly: AssemblyVersion("0.1.0.0")]
+[assembly: AssemblyFileVersion("0.1.0.0")]
