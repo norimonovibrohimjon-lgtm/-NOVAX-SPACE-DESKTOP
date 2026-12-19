@@ -1,0 +1,45 @@
+name: Build NOVAX SPACE
+
+on:
+  push:
+    branches: [ "main" ]
+    tags: [ "v*" ]
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+      - name: Build Release
+        run: msbuild NOVAX-SPACE.sln /m /p:Configuration=Release /p:Platform="Any CPU" /verbosity:minimal
+      - name: Install Inno Setup
+        run: choco install innosetup --no-progress -y
+      - name: Build installer
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path artifacts | Out-Null
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" installer\NOVAX-Space.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Upload build files
+        uses: actions/upload-artifact@v4
+        with:
+          name: NOVAX-SPACE-Windows
+          path: |
+            src/NOVAX.Space/bin/Release/NOVAX.Space.exe
+            artifacts/NOVAX-SPACE-Setup-0.1.0.exe
+          if-no-files-found: error
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            artifacts/NOVAX-SPACE-Setup-0.1.0.exe
+            src/NOVAX.Space/bin/Release/NOVAX.Space.exe
