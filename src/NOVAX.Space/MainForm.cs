@@ -229,8 +229,6 @@ namespace NOVAX.Space
                 }
                 lastEvents = found.OrderByDescending(x => x.Time).Take(120).ToList();
                 ShowEvents();
-                var list = content.Controls.OfType<ListView>().FirstOrDefault(x => x.Name == "eventList");
-                if (list != null) FillEventList(list, lastEvents);
                 footer.Text = "Scan complete  •  " + lastEvents.Count + " relevant warning/error event(s) found";
             }
             catch (Exception ex)
@@ -323,10 +321,6 @@ namespace NOVAX.Space
                 }
                 lastDriverIssues = issues;
                 ShowDevices();
-                var list = content.Controls.OfType<ListView>().FirstOrDefault(x => x.Name == "deviceList");
-                if (list != null)
-                    foreach (string issue in issues)
-                        list.Items.Add(new ListViewItem(issue.Split('|')));
                 footer.Text = "Device scan complete  •  " + issues.Count + " device issue(s) reported by Windows";
             }
             catch (Exception ex)
@@ -376,9 +370,6 @@ namespace NOVAX.Space
             ReadRunKey(Registry.LocalMachine, @"Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Run", "32-bit apps", results);
             lastStartup = results;
             ShowStartup();
-            var list = content.Controls.OfType<ListView>().FirstOrDefault(x => x.Name == "startupList");
-            if (list != null)
-                foreach (string line in results) list.Items.Add(new ListViewItem(line.Split('|')));
             footer.Text = "Startup scan complete  •  " + results.Count + " entry/entries found";
         }
 
