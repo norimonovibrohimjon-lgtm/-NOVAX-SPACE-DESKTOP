@@ -1,21 +1,21 @@
-#define MyAppName "NOVAX SPACE"
-#define MyAppVersion "0.1.0"
+#define MyAppName "NOVAX STUDY HUB"
+#define MyAppVersion "1.0.0"
 #define MyAppPublisher "NOVAX"
-#define MyAppExeName "NOVAX.Space.exe"
+#define MyAppExeName "NOVAX.StudyHub.exe"
 
 [Setup]
-AppId={{6D7EAB3E-3BA2-4F7D-8B6B-470E86B80291}
+AppId={{0A2E6F1D-5F57-4E77-9007-6953B9A3A0F8}
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppPublisher={#MyAppPublisher}
-DefaultDirName={autopf}\NOVAX SPACE
-DefaultGroupName=NOVAX SPACE
+DefaultDirName={localappdata}\Programs\NOVAX STUDY HUB
+DefaultGroupName=NOVAX STUDY HUB
 OutputDir=..\artifacts
-OutputBaseFilename=NOVAX-SPACE-Setup-0.1.0
+OutputBaseFilename=NOVAX-STUDY-HUB-Setup-1.0.0
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
-PrivilegesRequired=admin
+PrivilegesRequired=lowest
 SetupLogging=yes
 UninstallDisplayIcon={app}\{#MyAppExeName}
 
@@ -26,11 +26,11 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "desktopicon"; Description: "Create a desktop shortcut"; GroupDescription: "Additional icons:"; Flags: unchecked
 
 [Files]
-Source: "..\src\NOVAX.Space\bin\Release\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
+Source: "..\src\NOVAX.StudyHub\bin\Release\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
-Name: "{group}\NOVAX SPACE"; Filename: "{app}\{#MyAppExeName}"
-Name: "{autodesktop}\NOVAX SPACE"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
+Name: "{group}\NOVAX STUDY HUB"; Filename: "{app}\{#MyAppExeName}"
+Name: "{autodesktop}\NOVAX STUDY HUB"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
 
 [Run]
-Filename: "{app}\{#MyAppExeName}"; Description: "Launch NOVAX SPACE"; Flags: postinstall nowait skipifsilent
+Filename: "{app}\{#MyAppExeName}"; Description: "Launch NOVAX STUDY HUB"; Flags: postinstall nowait skipifsilent
