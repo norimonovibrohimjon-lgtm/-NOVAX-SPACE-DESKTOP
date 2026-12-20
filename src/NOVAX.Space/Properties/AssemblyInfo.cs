@@ -1,8 +1,8 @@
 using System.Reflection;
 using System.Runtime.InteropServices;
 
-[assembly: AssemblyTitle("NOVAX SPACE")]
-[assembly: AssemblyDescription("Windows desktop workspace")]
+[assembly: AssemblyTitle("NOVAX PC LAB")]
+[assembly: AssemblyDescription("Windows PC diagnostics workspace")]
 [assembly: AssemblyCompany("NOVAX")]
 [assembly: AssemblyProduct("NOVAX SPACE")]
 [assembly: AssemblyCopyright("Copyright © NOVAX")]
