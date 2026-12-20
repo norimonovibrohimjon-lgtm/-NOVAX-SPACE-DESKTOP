@@ -1,17 +1,17 @@
-#define MyAppName "NOVAX SPACE"
+#define MyAppName "NOVAX PC LAB"
 #define MyAppVersion "0.1.0"
 #define MyAppPublisher "NOVAX"
-#define MyAppExeName "NOVAX.Space.exe"
+#define MyAppExeName "NOVAX.PCLab.exe"
 
 [Setup]
 AppId={{6D7EAB3E-3BA2-4F7D-8B6B-470E86B80291}
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppPublisher={#MyAppPublisher}
-DefaultDirName={autopf}\NOVAX SPACE
+DefaultDirName={autopf}\NOVAX PC LAB
 DefaultGroupName=NOVAX SPACE
 OutputDir=..\artifacts
-OutputBaseFilename=NOVAX-SPACE-Setup-0.1.0
+OutputBaseFilename=NOVAX-PC-LAB-Setup-0.1.0
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
