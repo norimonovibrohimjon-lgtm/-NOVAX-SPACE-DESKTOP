@@ -1,4 +1,4 @@
-name: Build NOVAX SPACE
+name: Build NOVAX PC LAB
 
 on:
   push:
@@ -41,5 +41,5 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           files: |
-            artifacts/NOVAX-SPACE-Setup-0.1.0.exe
-            src/NOVAX.Space/bin/Release/NOVAX.Space.exe
+            artifacts/NOVAX-PC-LAB-Setup-0.1.0.exe
+            src/NOVAX.Space/bin/Release/NOVAX.PCLab.exe
