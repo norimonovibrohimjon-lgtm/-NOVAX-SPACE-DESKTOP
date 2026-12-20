@@ -1,36 +1,34 @@
-# NOVAX SPACE
+# NOVAX STUDY HUB
 
-A Windows desktop workspace for file management, storage monitoring, duplicate detection and ZIP backups.
+**A practical offline study workspace for Windows.**
 
-**Preview:** 0.1.0  
-**Platform target:** Windows 7 SP1 / Windows 10 / Windows 11  
-**Technology:** C# WinForms, .NET Framework 4.8
+NOVAX STUDY HUB brings homework planning, subject notes, flashcards, focus sessions, a weekly timetable and portable backups into one lightweight desktop app.
 
-## Source package
+## Features
 
-The complete source files are stored directly in this repository. Clone or download the repository, open `NOVAX-SPACE.sln` in Visual Studio, and build the `Release` configuration.
+- **Tasks and deadlines:** create assignments, choose a subject and due date, set priority, mark tasks complete.
+- **Subject notes:** save and edit notes for each subject.
+- **Flashcards:** create question-and-answer cards and reveal answers while revising.
+- **Focus timer:** 15, 25, 45 or 60-minute focus sessions, recorded automatically when completed.
+- **Weekly timetable:** add lessons by day and time.
+- **Progress:** review completed tasks and tracked focus time.
+- **Backup:** export and import your study data as a JSON file.
 
-## Features in Preview 0.1.0
+## Privacy and offline use
 
-- Browse folders and open files with their default Windows application.
-- Search names in the current folder.
-- Rename items and move items to the Windows Recycle Bin.
-- View connected drive capacity.
-- Find exact duplicate files using SHA-256.
-- Create ZIP backups of selected folders.
-- Dark NOVAX interface.
+The app works locally and does not require an account or internet connection. Study data is stored in:
 
-Duplicate detection is report-only: the app does not automatically delete duplicates. Files are processed locally.
+`%LOCALAPPDATA%\NOVAX\StudyHub\study-data.json`
+
+No analytics or advertising are included. Backup files may contain personal notes and should be kept private.
 
 ## Build
 
-Requires .NET Framework 4.8 Developer Pack and Visual Studio/MSBuild. To build the installer, install Inno Setup 6 and compile `installer/NOVAX-Space.iss`.
+- Visual Studio / MSBuild
+- .NET Framework 4.8 Developer Pack
+- Windows 7 SP1 or later (Windows 7 compatibility needs separate real-device testing)
 
-GitHub Actions workflow: `.github/workflows/build.yml`.
-
-## Compatibility note
-
-Windows 7 requires Service Pack 1 and .NET Framework 4.8 prerequisites. Compatibility must be verified on an actual Windows 7 installation before release.
+Open `NOVAX-SPACE.sln` and build the Release configuration.
 
 ## License
 
