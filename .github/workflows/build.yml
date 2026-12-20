@@ -2,7 +2,7 @@ name: Build NOVAX SPACE
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "main", "novax-pc-lab" ]
     tags: [ "v*" ]
   pull_request:
     branches: [ "main" ]
@@ -31,10 +31,10 @@ jobs:
       - name: Upload build files
         uses: actions/upload-artifact@v4
         with:
-          name: NOVAX-SPACE-Windows
+          name: NOVAX-PC-LAB-Windows
           path: |
-            src/NOVAX.Space/bin/Release/NOVAX.Space.exe
-            artifacts/NOVAX-SPACE-Setup-0.1.0.exe
+            src/NOVAX.Space/bin/Release/NOVAX.PCLab.exe
+            artifacts/NOVAX-PC-LAB-Setup-0.1.0.exe
           if-no-files-found: error
       - name: Publish GitHub Release
         if: startsWith(github.ref, 'refs/tags/v')
