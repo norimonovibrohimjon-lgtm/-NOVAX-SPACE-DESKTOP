@@ -9,7 +9,7 @@ AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppPublisher={#MyAppPublisher}
 DefaultDirName={autopf}\NOVAX PC LAB
-DefaultGroupName=NOVAX SPACE
+DefaultGroupName=NOVAX PC LAB
 OutputDir=..\artifacts
 OutputBaseFilename=NOVAX-PC-LAB-Setup-0.1.0
 Compression=lzma2
@@ -29,8 +29,8 @@ Name: "desktopicon"; Description: "Create a desktop shortcut"; GroupDescription:
 Source: "..\src\NOVAX.Space\bin\Release\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
-Name: "{group}\NOVAX SPACE"; Filename: "{app}\{#MyAppExeName}"
-Name: "{autodesktop}\NOVAX SPACE"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
+Name: "{group}\NOVAX PC LAB"; Filename: "{app}\{#MyAppExeName}"
+Name: "{autodesktop}\NOVAX PC LAB"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
 
 [Run]
-Filename: "{app}\{#MyAppExeName}"; Description: "Launch NOVAX SPACE"; Flags: postinstall nowait skipifsilent
+Filename: "{app}\{#MyAppExeName}"; Description: "Launch NOVAX PC LAB"; Flags: postinstall nowait skipifsilent
